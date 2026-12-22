@@ -34,7 +34,7 @@ import {
 
 ChartJS.register(CategoryScale, LinearScale, PointElement, LineElement, Title, Tooltip, Legend, Filler);
 
-const API_BASE = import.meta.env.VITE_API_URL || "https://vitalguard-ai-backend-skl9.onrender.com";
+const API_BASE = (import.meta.env.VITE_API_URL || "https://vitalguard-ai-backend-skl9.onrender.com").replace(/\/+$/, "");
 
 const smoothStep = (current, target, maxStep, minVal, maxVal, decimals = 0) => {
   const diff = target - current;
